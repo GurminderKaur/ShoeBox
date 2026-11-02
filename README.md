@@ -48,7 +48,7 @@ Your browser opens at **http://127.0.0.1:5178**. Drop in receipt photos (JPG or 
 
 Prefer not to install .NET? Download the ready-made app for Windows, macOS or Linux from [Releases](https://github.com/GurminderKaur/Shoebox/releases), unzip it, and run `shoebox` (`shoebox.exe` on Windows). You still need Ollama with `gemma3:4b`. On Windows, if SmartScreen warns about an unknown app, click **More info → Run anyway**: the app isn't code-signed.
 
-macOS and Linux work the same way: install the .NET 8 SDK and Ollama, then `dotnet run -c Release` in `src/Shoebox`.
+macOS and Linux work the same way: install the .NET 10 SDK and Ollama, then `dotnet run -c Release` in `src/Shoebox`.
 
 ### Options
 ```
@@ -84,7 +84,7 @@ To regenerate the samples: `python samples/make_samples.py` (needs Pillow).
 - **Control:** swap the model, tune the prompt, add rules for your trade, or run it on a laptop with no internet.
 
 ## Built with
-- [.NET 8](https://dotnet.microsoft.com) (ASP.NET Core minimal API). **No third-party NuGet packages.**
+- [.NET 10](https://dotnet.microsoft.com) (ASP.NET Core minimal API). **No third-party NuGet packages.**
 - [Ollama](https://ollama.com) and [Gemma 3](https://ai.google.dev/gemma) (open weights, [Gemma Terms of Use](https://ai.google.dev/gemma/terms)).
 - One self-contained HTML page: no CDNs or web fonts, so it works offline.
 
